@@ -1,0 +1,14 @@
+```sh
+# Python
+PYTHONPATH='.'
+
+# Django
+DJANGO_SETTINGS_MODULE='schnappart.settings'
+
+## Database
+DATABASES_DEFAULT_HOST=0.0.0.0
+DATABASES_DEFAULT_NAME=postgres_schnappart
+DATABASES_DEFAULT_USER=postgres_schnappart
+DATABASES_DEFAULT_PASSWORD=
+DATABASES_DEFAULT_PORT=5432
+```
